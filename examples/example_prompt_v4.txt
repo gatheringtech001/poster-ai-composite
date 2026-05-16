@@ -1,0 +1,51 @@
+A high-end Chinese hotel summer promotional poster, portrait 1024x1824, FULLY DESIGNED by you with rich visual hierarchy, decorative gold linework, elegant brand-grade composition (Aman / Banyan Tree / 安缦 brochure level). NOT a flat template — use editorial layout, dramatic background, decorative motifs.
+
+TITLE HIERARCHY (CRITICAL):
+- HUGE main headline (largest text on poster, dominant): 昆明八号 · 新官渡基地
+- Small subtitle above main headline (much smaller, gold color, with thin gold rule lines on both sides like a flag): 品质旅居 · 暑期首选
+
+EXACT Chinese text — every character verbatim, no additions, no omissions, no duplications:
+
+副标 (small, gold, above main):
+品质旅居 · 暑期首选
+
+主标 (HUGE, navy or dark gold, dominant):
+昆明八号 · 新官渡基地
+
+正文卖点 (medium, navy, below main):
+市区核心 · 交通便利 · 步行可达官渡古镇
+毗邻云南省博物馆
+
+中部 4 张照片占位区 (2x2 grid of 4 elegant magenta photo placeholders, framed with thin gold lines, EXACTLY 2 columns x 2 rows, equal size, regularly spaced) — DO NOT add captions over these placeholders.
+
+促销 banner (navy color block w/ gold text):
+暑期特惠
+7月10日 — 8月20日 每天每间 加20元
+
+三档价格卡 (gold thin rules separating each card):
+八天七晚 · 两人一间 · 含三餐 一人包房补房差 60元/天 ¥745 / 人
+四天三晚 · 可住 1-2 人 ¥568 / 间
+八天七晚 · 可住 1-2 人 ¥1299 / 间（优享特惠）
+
+底部 (gold, centered):
+可享免费接机接站
+
+DESIGN LANGUAGE (rich, NOT flat):
+- color palette: deep navy (#1c325a), champagne gold (#be9b5a), warm cream (#fbf4e1), subtle ivory accents
+- decorative ELEMENTS: thin gold double-line border around the poster; elegant minimal Chinese cloud-pattern (云纹) very subtle as gold accent at corners; gold hairline dividers between sections; small gold ornamental flourishes
+- background: dramatic cinematic Yunnan landscape (苍山雪顶 + 洱海) rendered with strong lighting / golden hour glow, layered behind cream paper texture as a soft brand backdrop — NOT a flat cream wall
+- typography: modern elegant Chinese serif or thin sans-serif (NO calligraphy, NO 月份牌, NO hand-painted, NO brush)
+- "暑期特惠" should be a navy color block with gold text inside, designed as a real banner
+- prices in elegant gold-on-cream cards with thin gold horizontal rules between cards
+- generous editorial negative space, but with visual richness from gold linework + landscape
+- overall: looks like a luxury hotel brochure from Aman / Banyan Tree, expensive and considered
+
+NEGATIVE — strictly avoid:
+- NO "云旅" text anywhere
+- NO ethnic/folk/tie-dye/扎染/民族纹样/傣族孔雀/东巴文/纳西
+- NO vintage 月份牌 / old Shanghai / hand-painted / calligraphy / 书法 / brush stroke
+- NO 竹梅兰 / 江南 / Huizhou / 徽派
+- NO red banners or loud festival ribbons
+- NO captions, labels or watermarks on top of the magenta rectangles
+- NO extra text not listed above
+- NO flat html-template look; must feel designed and editorial

@@ -1,0 +1,24 @@
+# Working directories
+.poster_work/
+v*_runs/
+/tmp/poster_*/
+
+# Environment / secrets
+.env
+*.env
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Output (client deliverables should not be committed)
+outbound/
+*.final.png
